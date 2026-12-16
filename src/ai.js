@@ -1,5 +1,5 @@
 /*
- * Baduk Buddies — computer opponent.
+ * GO — computer opponent.
  * Monte-Carlo tree search with RAVE (all-moves-as-first), heuristic priors and
  * light tactical playouts. Strength is controlled by playout count and "noise".
  */

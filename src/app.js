@@ -1,4 +1,4 @@
-/* Baduk Buddies — UI controller. */
+/* GO — UI controller. */
 (() => {
   'use strict';
 

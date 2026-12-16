@@ -1,4 +1,4 @@
-/* Baduk Buddies — tiny synthesized sound effects (no audio files needed). */
+/* GO — tiny synthesized sound effects (no audio files needed). */
 (function (root) {
   'use strict';
   let ctx = null;

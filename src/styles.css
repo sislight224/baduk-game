@@ -1,5 +1,5 @@
 /* =====================================================================
-   Baduk Buddies — styles. Two themes: .theme-cartoon and .theme-clean
+   GO — styles. Two themes: .theme-cartoon and .theme-clean
    ===================================================================== */
 
 :root {
@@ -425,3 +425,9 @@ kbd { border: 1.5px solid var(--line); border-bottom-width: 3px; border-radius: 
   .logo-svg { width: 160px; height: 95px; }
   .title { font-size: 46px; }
 }
+
+/* ---------- "GO" title ---------- */
+.title.title-go { font-size: 112px; letter-spacing: 8px; line-height: .95; }
+.theme-clean .title.title-go { font-size: 96px; letter-spacing: 6px; }
+.theme-clean .title.title-go span { color: inherit; font-weight: inherit; }
+@media (max-height: 720px) { .title.title-go { font-size: 84px; } }

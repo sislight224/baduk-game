@@ -1,10 +1,10 @@
 {
-  "name": "baduk-buddies",
-  "productName": "Baduk Buddies",
+  "name": "go-game",
+  "productName": "GO",
   "version": "1.0.0",
-  "description": "The game of Go (Baduk) for Windows: play a friend or climb 50 computer levels.",
+  "description": "GO: the classic board game for Windows. Play a friend or climb 50 computer levels.",
   "main": "main.js",
-  "author": "Baduk Buddies",
+  "author": "GO",
   "license": "MIT",
   "private": true,
   "scripts": {
@@ -15,8 +15,8 @@
     "dist": "electron-builder --win"
   },
   "build": {
-    "appId": "com.badukbuddies.game",
-    "productName": "Baduk Buddies",
+    "appId": "com.gogame.app",
+    "productName": "GO",
     "directories": {
       "output": "dist",
       "buildResources": "build"
@@ -47,10 +47,10 @@
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
-      "shortcutName": "Baduk Buddies"
+      "shortcutName": "GO"
     },
     "portable": {
-      "artifactName": "BadukBuddies-Portable-${version}.exe"
+      "artifactName": "GO-Portable-${version}.exe"
     }
   },
   "devDependencies": {

@@ -1,5 +1,5 @@
 /*
- * Baduk Buddies — Go rules engine.
+ * GO — Go rules engine.
  * Fast board with chain tracking (pseudo-liberties), used both by the UI and the AI worker.
  * Works in a browser window, a Web Worker and Node (for tests).
  */

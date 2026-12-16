@@ -1,4 +1,4 @@
-/* Baduk Buddies — 50 computer levels. */
+/* GO — 50 computer levels. */
 (function (root) {
   'use strict';
 

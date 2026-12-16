@@ -1,6 +1,6 @@
-# Baduk Buddies
+# GO
 
-The game of Go (Baduk) as a Windows desktop app.
+The classic board game of Go as a Windows desktop app.
 
 - **vs Computer**: 50 levels with 10 characters.
   - Levels 1–20 are on a 9×9 board, levels 21–35 on 13×13, and levels 36–50 on 19×19.
@@ -29,8 +29,8 @@ npm run dist
 
 Output goes to `dist/`:
 
-- `Baduk Buddies Setup 1.0.0.exe` is the installer.
-- `BadukBuddies-Portable-1.0.0.exe` runs without installing.
+- `GO Setup 1.0.0.exe` is the installer.
+- `GO-Portable-1.0.0.exe` runs without installing.
 
 `npm run pack` builds an unpacked folder only, at `dist/win-unpacked/`.
 

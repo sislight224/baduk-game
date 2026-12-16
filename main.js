@@ -13,7 +13,7 @@ function createWindow() {
     height: 860,
     minWidth: 960,
     minHeight: 660,
-    title: 'Baduk Buddies',
+    title: 'GO',
     backgroundColor: '#9fdcff',
     icon: path.join(__dirname, 'build', 'icon.png'),
     autoHideMenuBar: true,
